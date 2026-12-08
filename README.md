@@ -40,7 +40,6 @@ Senior Product Engineer at **Esri**, building **ArcGIS Enterprise on Kubernetes*
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 
 ### GitHub stats
-![Stats](https://github-readme-stats.vercel.app/api?username=learnershuvam&show_icons=true&hide_border=true)
 ![Streak](https://streak-stats.demolab.com?user=learnershuvam&hide_border=true)
 
 ### Connect
