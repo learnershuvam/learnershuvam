@@ -28,6 +28,9 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="30" alt="Prometheus" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="30" alt="Grafana" />
 <img src="https://cdn.simpleicons.org/ansible/EE0000" height="30" alt="Ansible" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="30" alt="Jenkins" />
+<img src="https://cdn.simpleicons.org/redhatopenshift" height="30" alt="OpenShift" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rancher/rancher-original.svg" height="30" alt="Rancher" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="Linux" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="30" alt="Bash" />
 </p>
@@ -42,6 +45,11 @@
 <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-Monitoring-E6522C?logo=prometheus&logoColor=white&style=flat-square"/>
 <img alt="Grafana" src="https://img.shields.io/badge/Grafana-Observability-F46800?logo=grafana&logoColor=white&style=flat-square"/>
 <img alt="Ansible" src="https://img.shields.io/badge/Ansible-Automation-EE0000?logo=ansible&logoColor=white&style=flat-square"/>
+<img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?logo=jenkins&logoColor=white&style=flat-square"/>
+<img alt="OpenShift" src="https://img.shields.io/badge/OpenShift-Platform-EE0000?logo=redhatopenshift&logoColor=white&style=flat-square"/>
+<img alt="Rancher" src="https://img.shields.io/badge/Rancher-Cluster_Mgmt-0075A8?logo=rancher&logoColor=white&style=flat-square"/>
+<img alt="ReadyAPI" src="https://img.shields.io/badge/ReadyAPI-API_Testing-6BB549?style=flat-square"/>
+<img alt="Shell" src="https://img.shields.io/badge/Shell-Scripting-4EAA25?logo=gnubash&logoColor=white&style=flat-square"/>
 </p>
 
 ---
@@ -110,4 +118,4 @@
 
 ---
 
-> _"Treat your Helm charts like production code."_ ⚙️
+> _"Treat your work like a travel."_ ⚙️
